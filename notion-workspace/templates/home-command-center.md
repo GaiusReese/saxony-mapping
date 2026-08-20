@@ -10,6 +10,7 @@ Paste into Notion page **Home / Command Center**.
 
 ### Quick actions
 - New Reservation  
+- Assign Seat  
 - Log Incident  
 - Start Night Close  
 - Add Task  
@@ -17,6 +18,8 @@ Paste into Notion page **Home / Command Center**.
 ---
 
 ## Tonight
+
+*(Linked view: Seats / Tables → board by Zone)*
 
 *(Linked view: Reservations → filter Date = Today, hide Cancelled)*
 
