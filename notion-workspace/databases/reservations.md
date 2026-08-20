@@ -11,7 +11,8 @@
 | Date | Date | Service date |
 | Arrival time | Text | e.g. 10:30pm |
 | Party size | Number | |
-| Table / area | Select | Bar, High-top, Booth, Lounge, Standing, TBD |
+| Zone preference | Select | Bar, Island, Lounge, Private, Standing, TBD |
+| Seat(s) | Relation | ↔ Seats / Tables (multi) — use map codes B#, I#, 21–24, P1 |
 | Status | Select | Inquiry, Tentative, Confirmed, Seated, Completed, No-show, Cancelled, Waitlist |
 | Guest | Relation | ↔ Guest Profiles |
 | Occasion | Select | None, Birthday, Anniversary, Private, Corporate, Hotel |
@@ -27,10 +28,12 @@
 ## Views
 
 - **Tonight** — Date is today, Status not in Cancelled
+- **Tonight by seat** — same filter; group or sort via related Seat(s)
 - **This week** — calendar by Date
 - **Waitlist** — Status = Waitlist
 - **No-shows (30d)** — for pattern review
 - **Comps** — Comp checked
+- **P1 / Private** — Seat(s) contains P1
 
 ## Template: New Reservation
 

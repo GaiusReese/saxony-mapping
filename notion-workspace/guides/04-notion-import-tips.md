@@ -17,4 +17,4 @@
 
 ## Suggested build order for relations
 
-People → Vendors → Inventory → Guests → Events → Shifts → Reservations → Closings → Incidents → Tasks → Compliance → SOPs
+People → Vendors → Inventory → Guests → Seats / Tables → Events → Shifts → Reservations → Closings → Incidents → Tasks → Compliance → SOPs

@@ -8,10 +8,11 @@ Joint admin workspace for a Miami late-night hospitality lounge. Designed for ph
 Lounge Admin — Joint
 ├── 🏠 Home / Command Center
 ├── 📅 Tonight
+│   ├── Floor Map (image + Seats board)
 │   ├── Pre-Shift Brief
 │   ├── Door & Dress Code Card
 │   ├── Live Floor Notes
-│   └── Linked: Reservations (Tonight) · Shifts · Incidents
+│   └── Linked: Seats · Reservations (Tonight) · Shifts · Incidents
 ├── 🧾 Admin Hub
 │   ├── Partner Decisions Log
 │   ├── Weekly Ops Sync
@@ -40,6 +41,7 @@ Lounge Admin — Joint
 │   ├── License Vault (files)
 │   └── Inspection Prep
 ├── 📚 Knowledge Base
+│   ├── Floor Map (canonical seat legend)
 │   ├── SOPs (DB)
 │   ├── Scripts (door, host, VIP)
 │   ├── Cocktail Specs (optional)
@@ -93,6 +95,7 @@ Include:
 | POs | `PO-YYYYMMDD-##` | `PO-20260818-01` |
 | Incidents | `INC-YYYYMMDD-##` | `INC-20260816-02` |
 | Guests | `Last, First` | `Reyes, Camila` |
+| Seats | Map codes only | `B7`, `I2`, `21`, `P1` |
 
 ## Tags to standardize
 

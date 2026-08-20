@@ -18,6 +18,7 @@ Use this repo to stand up Notion in a weekend: information architecture, role pe
 | Area | Purpose |
 |------|---------|
 | Ops Command Center | Nightly open/close, floor notes, incidents |
+| Floor Map / Seats | B1–B14, I1–I4, 21–24, P1 — tied to reservations |
 | Guest & Reservations | Tables, VIPs, walk-ins, hotel comps |
 | Team & Scheduling | Roster, shifts, training |
 | Inventory & Vendors | Liquor, mixers, glassware, POs |

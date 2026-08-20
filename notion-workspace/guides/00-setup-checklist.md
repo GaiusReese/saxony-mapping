@@ -36,6 +36,7 @@ Create empty databases first, then add relations.
 | 3 | Inventory Items | `../databases/inventory-items.md` |
 | 4 | Purchase Orders | `../databases/purchase-orders.md` |
 | 5 | Guest Profiles | `../databases/guest-profiles.md` |
+| 5b | Seats / Tables | `../databases/seats-tables.md` |
 | 6 | Reservations | `../databases/reservations.md` |
 | 7 | Shift Schedule | `../databases/shift-schedule.md` |
 | 8 | Nightly Closings | `../databases/nightly-closings.md` |
@@ -54,6 +55,7 @@ In each database: `⋯` → **Merge with CSV** (or Import).
 | `../imports/people-directory.csv` | People Directory |
 | `../imports/vendors.csv` | Vendors |
 | `../imports/inventory-items.csv` | Inventory Items |
+| `../imports/seats-tables.csv` | Seats / Tables |
 | `../imports/compliance-tracker.csv` | Compliance Tracker |
 | `../imports/sops.csv` | SOPs |
 | `../imports/tasks.csv` | Tasks |
@@ -64,11 +66,12 @@ Replace placeholder names/emails with your real partners and managers before inv
 
 After imports:
 
-- Reservations → Guest Profiles, Events, Shift leads
+- Reservations → Guest Profiles, Seats / Tables, Events, Shift leads
 - Nightly Closings → Shift Schedule, Events
 - Purchase Orders → Vendors, Inventory Items
 - Tasks → People, related Night / Event
 - Incidents → People (reported by), Nightly Closing
+- Upload floor plan image to Knowledge Base → Floor Map + pin on Tonight
 
 ## 5. Access & roles
 
