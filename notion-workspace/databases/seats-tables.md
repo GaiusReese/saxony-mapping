@@ -8,8 +8,8 @@
 
 | Property | Type | Options / notes |
 |----------|------|-----------------|
-| Seat | Title | Code exactly as on map: `B1` … `B14`, `I1` … `I4`, `21`–`24`, `P1` |
-| Zone | Select | Bar, Island, Lounge, Private |
+| Seat | Title | Code exactly as on map: `B1` … `B14`, `11`–`14`, `21`–`24`, `P1` |
+| Zone | Select | Bar, Left, Lounge, Private |
 | Sort order | Number | For stable Tonight sorting (see CSV) |
 | Capacity | Number | Default covers for that position |
 | Min spend | Number | Optional; especially P1 |

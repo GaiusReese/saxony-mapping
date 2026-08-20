@@ -1,22 +1,22 @@
 Seat,Zone,Sort order,Capacity,Min spend,Status,VIP default,Notes
-B1,Bar,1,1,,Open,false,Bar left vertical — top
-B2,Bar,2,1,,Open,false,Bar left vertical
-B3,Bar,3,1,,Open,false,Bar left vertical
-B4,Bar,4,1,,Open,false,Bar left vertical
-B5,Bar,5,1,,Open,false,Bar left vertical — bottom of left rail
-B6,Bar,6,1,,Open,false,Bar bottom horizontal — left
-B7,Bar,7,1,,Open,false,Bar bottom horizontal
-B8,Bar,8,1,,Open,false,Bar bottom horizontal
-B9,Bar,9,1,,Open,false,Bar bottom horizontal — right
-B10,Bar,10,1,,Open,false,Bar right vertical — top
-B11,Bar,11,1,,Open,false,Bar right vertical
-B12,Bar,12,1,,Open,false,Bar right vertical
-B13,Bar,13,1,,Open,false,Bar right vertical
-B14,Bar,14,1,,Open,false,Bar right vertical — bottom of right rail
-I1,Island,20,2,,Open,false,Left island / interior — top
-I2,Island,21,2,,Open,false,Left island / interior
-I3,Island,22,2,,Open,false,Left island / interior
-I4,Island,23,2,,Open,false,Left island / interior — bottom
+B1,Bar,1,1,,Open,false,Bar left rail — top
+B2,Bar,2,1,,Open,false,Bar left rail
+B3,Bar,3,1,,Open,false,Bar left rail
+B4,Bar,4,1,,Open,false,Bar left rail — bottom of left side
+B5,Bar,5,1,,Open,false,Bar bottom rail — left corner
+B6,Bar,6,1,,Open,false,Bar bottom rail
+B7,Bar,7,1,,Open,false,Bar bottom rail
+B8,Bar,8,1,,Open,false,Bar bottom rail
+B9,Bar,9,1,,Open,false,Bar bottom rail
+B10,Bar,10,1,,Open,false,Bar bottom rail — right corner
+B11,Bar,11,1,,Open,false,Bar right rail — bottom
+B12,Bar,12,1,,Open,false,Bar right rail
+B13,Bar,13,1,,Open,false,Bar right rail
+B14,Bar,14,1,,Open,false,Bar right rail — top
+11,Left,20,2,,Open,false,Left seating — top
+12,Left,21,2,,Open,false,Left seating
+13,Left,22,2,,Open,false,Left seating
+14,Left,23,2,,Open,false,Left seating — bottom
 23,Lounge,30,2,,Open,false,Right lounge — central cluster
 24,Lounge,31,2,,Open,false,Right lounge — central cluster
 21,Lounge,32,2,,Open,false,Right lounge — bottom-right perimeter
