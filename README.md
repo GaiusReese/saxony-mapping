@@ -4,7 +4,20 @@ Blueprint and import kits for a **joint administrative Notion workspace** for a 
 
 Use this repo to stand up Notion in a weekend: information architecture, role permissions, database schemas, CSV starters, and page templates.
 
-## Quick start
+## Quick start — get it into the Notion app
+
+1. Follow [`notion-workspace/guides/06-push-to-notion-app.md`](notion-workspace/guides/06-push-to-notion-app.md)
+2. Paste your `NOTION_TOKEN` + parent page URL in chat (or export them) and run:
+
+```bash
+export NOTION_TOKEN='ntn_...'
+export NOTION_PARENT_PAGE_ID='https://www.notion.so/...'
+python3 scripts/push_to_notion.py
+```
+
+That creates the live Command Center, seat map database, and admin databases **inside Notion**.
+
+## Manual / kit start (no API)
 
 1. Read [`notion-workspace/guides/00-setup-checklist.md`](notion-workspace/guides/00-setup-checklist.md)
 2. Build the page tree from [`notion-workspace/guides/01-information-architecture.md`](notion-workspace/guides/01-information-architecture.md)
