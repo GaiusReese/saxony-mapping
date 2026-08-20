@@ -1,0 +1,8 @@
+Name,Role,Status,Email,Phone,Departments,Notes
+Alex Rivera,Partner,Active,alex.partner@example.com,305-555-0101,"Admin,Finance",Operating partner — spend approvals
+Jordan Lee,GM,Active,jordan.gm@example.com,305-555-0102,"Admin,Floor",Day-to-day ops lead
+Sam Ortiz,Floor Lead,Active,sam.floor@example.com,305-555-0103,"Door,Floor",Thu–Sat floor lead
+Casey Nguyen,Host,Active,casey.host@example.com,305-555-0104,"Door,Floor",Reservations + door
+Riley Brooks,Bar Lead,Active,riley.bar@example.com,305-555-0105,Bar,Pars + specs
+Morgan Price,Finance,Active,morgan.finance@example.com,305-555-0106,Finance,Nightly close lock + vendors
+Taylor Kim,Talent Buyer,Active,taylor.talent@example.com,305-555-0107,Talent,DJ calendar

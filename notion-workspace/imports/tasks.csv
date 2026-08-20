@@ -1,0 +1,9 @@
+Task,Status,Priority,Area,Due,Decision?,Notes
+Replace placeholder people emails with real partner contacts,Todo,P0,Admin,,false,Do before inviting staff
+Set spend approval threshold on Admin Operating Agreement,Todo,P0,Admin,,true,Partners must agree $ amount
+Upload current liquor license PDF to Compliance,Todo,P0,Compliance,,false,
+Confirm next 2 weeks DJ holds in Events DB,Todo,P1,Talent,,false,
+Count glassware and set real On hand numbers,Todo,P1,Bar,,false,
+Create Tonight page linked views,Todo,P1,Admin,,false,
+Invite GM + Floor Lead to Lounge Ops teamspace,Todo,P0,Admin,,false,
+Draft door script in SOP body,Todo,P1,Door,,false,
