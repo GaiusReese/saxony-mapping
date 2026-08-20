@@ -3,3 +3,5 @@ notion-workspace/.last-push.json
 .env.notion
 .env
 notion-workspace/.last-push.json
+__pycache__/
+*.pyc
