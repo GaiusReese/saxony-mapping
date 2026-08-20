@@ -1,0 +1,19 @@
+{
+  "name": "saxony-mapping",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Saxony lounge Notion workspace: floor plan, clients, promoters, and nightly bookings.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "provision": "node src/provision.js",
+    "open-night": "node src/open-night.js",
+    "export-csv": "node src/export-csv.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^5.25.2"
+  }
+}

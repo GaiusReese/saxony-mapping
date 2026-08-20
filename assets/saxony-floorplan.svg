@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">Saxony lounge floor plan</title>
+  <desc id="desc">Seat map with left lounge 1114, bar B1B14, right lounge 2124, and private P1.</desc>
+  <rect width="1280" height="760" fill="#0b1b33"/>
+  <text x="640" y="48" text-anchor="middle" fill="#d4af37" font-family="Georgia, serif" font-size="28">Saxony Lounge</text>
+  <text x="640" y="78" text-anchor="middle" fill="#9aa7bc" font-family="Helvetica, Arial, sans-serif" font-size="14">Nightly floor · 23 seats</text>
+
+  <!-- Left lounge -->
+  <rect x="56" y="120" width="150" height="520" rx="18" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <text x="131" y="148" text-anchor="middle" fill="#d4af37" font-family="Helvetica, Arial, sans-serif" font-size="13">Left Lounge</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle">
+    <circle cx="131" cy="210" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/>
+    <text x="131" y="216" fill="#d4af37">11</text>
+    <circle cx="131" cy="310" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/>
+    <text x="131" y="316" fill="#d4af37">12</text>
+    <circle cx="131" cy="410" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/>
+    <text x="131" y="416" fill="#d4af37">13</text>
+    <circle cx="131" cy="510" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/>
+    <text x="131" y="516" fill="#d4af37">14</text>
+  </g>
+
+  <!-- Center U-bar -->
+  <path d="M340 140 V430 H940 V140" fill="none" stroke="#d4af37" stroke-width="46" stroke-linejoin="round" stroke-linecap="butt"/>
+  <path d="M340 140 V430 H940 V140" fill="none" stroke="#0b1b33" stroke-width="30" stroke-linejoin="round"/>
+  <text x="640" y="300" text-anchor="middle" fill="#d4af37" font-family="Georgia, serif" font-size="22">BAR</text>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#d4af37">
+    <!-- Left rail B1B4, top to bottom -->
+    <circle cx="340" cy="170" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="340" y="175">B1</text>
+    <circle cx="340" cy="240" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="340" y="245">B2</text>
+    <circle cx="340" cy="310" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="340" y="315">B3</text>
+    <circle cx="340" cy="380" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="340" y="385">B4</text>
+    <!-- Bottom B5B10 -->
+    <circle cx="390" cy="430" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="390" y="435">B5</text>
+    <circle cx="490" cy="430" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="490" y="435">B6</text>
+    <circle cx="590" cy="430" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="590" y="435">B7</text>
+    <circle cx="690" cy="430" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="690" y="435">B8</text>
+    <circle cx="790" cy="430" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="790" y="435">B9</text>
+    <circle cx="890" cy="430" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="890" y="435">B10</text>
+    <!-- Right rail B11B14, bottom to top -->
+    <circle cx="940" cy="380" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="940" y="385">B11</text>
+    <circle cx="940" cy="310" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="940" y="315">B12</text>
+    <circle cx="940" cy="240" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="940" y="245">B13</text>
+    <circle cx="940" cy="170" r="22" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="940" y="175">B14</text>
+  </g>
+
+  <!-- Right lounge nooks -->
+  <rect x="1030" y="120" width="170" height="210" rx="16" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <text x="1115" y="148" text-anchor="middle" fill="#d4af37" font-family="Helvetica, Arial, sans-serif" font-size="13">Upper</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#d4af37">
+    <circle cx="1080" cy="230" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="1080" y="236">23</text>
+    <circle cx="1150" cy="230" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="1150" y="236">24</text>
+  </g>
+
+  <rect x="1030" y="360" width="170" height="210" rx="16" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <text x="1115" y="388" text-anchor="middle" fill="#d4af37" font-family="Helvetica, Arial, sans-serif" font-size="13">Lower</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#d4af37">
+    <circle cx="1080" cy="470" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="1080" y="476">21</text>
+    <circle cx="1150" cy="470" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/><text x="1150" y="476">22</text>
+  </g>
+
+  <!-- Private -->
+  <rect x="1030" y="590" width="170" height="110" rx="16" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <text x="1115" y="618" text-anchor="middle" fill="#d4af37" font-family="Helvetica, Arial, sans-serif" font-size="13">Private</text>
+  <circle cx="1115" cy="655" r="26" fill="#12243f" stroke="#d4af37" stroke-width="2"/>
+  <text x="1115" y="661" text-anchor="middle" fill="#d4af37" font-family="Helvetica, Arial, sans-serif" font-size="14">P1</text>
+</svg>

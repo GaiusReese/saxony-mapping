@@ -1,0 +1,14 @@
+{
+  "homePageId": "replace-after-provision",
+  "homeUrl": "https://www.notion.so/...",
+  "databases": {
+    "locations": { "databaseId": "", "dataSourceId": "", "url": "" },
+    "clients": { "databaseId": "", "dataSourceId": "", "url": "" },
+    "promoters": { "databaseId": "", "dataSourceId": "", "url": "" },
+    "nights": { "databaseId": "", "dataSourceId": "", "url": "" },
+    "bookings": { "databaseId": "", "dataSourceId": "", "url": "" }
+  },
+  "locationPages": {
+    "B1": "page-id-per-seat"
+  }
+}
