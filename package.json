@@ -1,0 +1,28 @@
+{
+  "name": "saxony-mapping",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive web map of the 13 districts of Saxony, Germany.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/leaflet": "^1.9.12",
+    "@types/node": "^22.10.2",
+    "eslint": "^9.17.0",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0",
+    "vite": "^7.1.5",
+    "vitest": "^4.0.0"
+  }
+}
