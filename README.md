@@ -13,9 +13,10 @@ Use this repo to stand up Notion in a weekend: information architecture, role pe
 export NOTION_TOKEN='ntn_...'
 export NOTION_PARENT_PAGE_ID='https://www.notion.so/...'
 python3 scripts/push_to_notion.py
+python3 scripts/simplify_notion.py   # friendly labels for hosts
 ```
 
-That creates the live Command Center, seat map database, and admin databases **inside Notion**.
+That creates the live Command Center, seat map database, and admin databases **inside Notion**, then switches to **simple admin mode** (see [`guides/07-simple-admin-mode.md`](notion-workspace/guides/07-simple-admin-mode.md)).
 
 ## Manual / kit start (no API)
 
