@@ -1,0 +1,15 @@
+Item,Category,Subcategory,Unit,On hand,Par,Reorder qty,Storage,Status,Notes
+Casamigos Blanco,Spirits,Tequila,Bottle,8,12,12,Main bar,Active,House tequila
+Casamigos Reposado,Spirits,Tequila,Bottle,6,8,6,Main bar,Active,
+Hendrick's Gin,Spirits,Gin,Bottle,4,6,6,Back bar,Active,
+Grey Goose,Spirits,Vodka,Bottle,10,12,12,Main bar,Active,
+Don Julio 1942,Spirits,Tequila,Bottle,3,4,3,Back bar,Active,VIP / bottle
+Veuve Clicquot Yellow,Champagne,Champagne,Bottle,10,12,12,Storage cage,Active,
+Dom Pérignon,Champagne,Champagne,Bottle,2,2,2,Storage cage,Active,Allocation
+Fever-Tree Elderflower,Mixer,Tonic/soda,Case,3,4,4,Storage cage,Active,
+Angostura Bitters,Mixer,Bitters,Each,4,3,2,Main bar,Active,
+Coupe glass,Glassware,,Each,36,48,24,Storage cage,Active,
+Nick & Nora,Glassware,,Each,24,36,24,Storage cage,Active,
+Highball,Glassware,,Each,48,60,24,Main bar,Active,
+Bar napkins,Disposables,,Case,5,4,4,Storage cage,Active,
+Black straws,Disposables,,Case,2,2,2,Storage cage,Active,
